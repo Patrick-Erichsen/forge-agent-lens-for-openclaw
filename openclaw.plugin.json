@@ -1,4 +1,6 @@
 {
+  "homepage": "https://www.coreweave.com/products/coreweave-forge/agent-lens",
+  "privacyPolicyUrl": "https://docs.coreweave.com/policies/terms-of-service/privacy-policy",
   "id": "forge",
   "name": "CoreWeave Forge",
   "version": "0.2.1",
